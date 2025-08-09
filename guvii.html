@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trabook — Travel Agency</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="wrap header-row">
+      <div class="logo">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Logo.png" alt="logo" class="logo-icon">
+        <span class="logo-text"></span>
+      </div>
+
+      <nav class="main-nav">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Destination</a>
+        <a href="#">Tour</a>
+        <a href="#">Blog</a>
+      </nav>
+
+      <div class="auth">
+        <a class="login" href="#">Login</a>
+        <a class="signup" href="#">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-row">
+      <div class="hero-left">
+        <h1 class="hero-title">
+          Get started your exciting <span class="accent">journey</span> with us.
+        </h1>
+        <p class="hero-sub">
+          A Team of experienced tourism professionals will provide you with the best advice and tips for your desire place.
+        </p>
+        <a class="btn-outline" href="#">Discover Now</a>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-art">
+          <div class="circle-bg">
+          <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Image (1).png" alt="traveler" class="traveler">
+        </div>
+        
+
+    <!-- Search Bar -->
+    <div class="wrap search-wrap">
+      <div class="search-card">
+        <div class="field">
+          <label>Location <span class="chev">▾</span></label>
+          <small>Where are you going</small>
+        </div>
+        <div class="field">
+          <label>Date <span class="chev">▾</span></label>
+          <small>When you will go</small>
+        </div>
+        <div class="field">
+          <label>Guest <span class="chev">▾</span></label>
+          <small>Number of guest</small>
+        </div>
+        <button class="btn-primary">Explore Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- THINGS YOU NEED TO DO -->
+  <section class="info-cards">
+    <div class="wrap section-head">
+      <h2>Things you need to <span class="accent">do</span></h2>
+      <p class="muted">We ensure that you'll embark on a perfectly planned, safe vacation at a price you can afford.</p>
+    </div>
+
+    <div class="wrap cards-row">
+      <div class="card small">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Group.png" alt="">
+        <h4>Sign Up</h4>
+        <p>Complete all the work associated with planning and processing</p>
+      </div>
+      <div class="card small">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Group (1).png" alt="">
+        <h4>Worth of Money</h4>
+        <p>After successful access then book from exclusive deals & pricing</p>
+      </div>
+      <div class="card small">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Group (2).png" alt="">
+        <h4>Exciting Travel</h4>
+        <p>Start and explore a wide range of exciting travel experiences.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXCLUSIVE DEALS -->
+  <section class="deals">
+    <div class="wrap section-head">
+      <h2>Exclusive <span class="accent">deals & discounts</span></h2>
+      <p class="muted">Discover our fantastic early booking discounts & start planning your journey.</p>
+    </div>
+
+    <div class="wrap cards-row carousel" id="deals-carousel">
+      <!-- Card examples -->
+      <div class="card deal">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Imagemadrid.png" alt="Madrid">
+        <div class="deal-info">
+          <h4>Madrid</h4>
+          <div class="meta"><span>Spain</span><span class="rating">4.8</span></div>
+          <div class="price">$520 <small class="old">$680</small></div>
+        </div>
+      </div>
+
+      <div class="card deal">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Image (5).png" alt="Firenze">
+        <div class="deal-info">
+          <h4>Firenze</h4>
+          <div class="meta"><span>Italy</span><span class="rating">4.5</span></div>
+          <div class="price">$510 <small class="old">$599</small></div>
+        </div>
+      </div>
+
+      <div class="card deal">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Image (6).png" alt="Paris">
+        <div class="deal-info">
+          <h4>Paris</h4>
+          <div class="meta"><span>France</span><span class="rating">4.6</span></div>
+          <div class="price">$540 <small class="old">$690</small></div>
+        </div>
+      </div>
+
+      <div class="card deal">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Image (7).png" alt="London">
+        <div class="deal-info">
+          <h4>London</h4>
+          <div class="meta"><span>UK</span><span class="rating">4.4</span></div>
+          <div class="price">$530 <small class="old">$650</small></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap carousel-controls">
+      <button id="prev-deal">◀</button>
+      <button id="next-deal">▶</button>
+    </div>
+  </section>
+
+  <!-- BEST VACATION PLAN -->
+  <section class="vacation">
+    <div class="wrap section-head">
+      <h2>Best <span class="accent">vacation plan</span></h2>
+      <p class="muted">Plan your perfect vacation with our travel agency. Choose among hundreds of all-inclusive offers!</p>
+    </div>
+
+    <div class="wrap cards-row">
+      <div class="card vacation">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Image (15).png" alt="">
+        <div class="vac-info">
+          <h4>Rome, Italy</h4>
+          <div class="vac-meta">$5.42k <span>10 Days Trip</span></div>
+        </div>
+      </div>
+      <div class="card vacation">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Image (9).png" alt="">
+        <div class="vac-info">
+          <h4>London, UK</h4>
+          <div class="vac-meta">$2.42k <span>07 Days Trip</span></div>
+        </div>
+      </div>
+      <div class="card vacation">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Image (8).png" alt="">
+        <div class="vac-info">
+          <h4>Osaka, Japan</h4>
+          <div class="vac-meta">$5.42k <span>10 Days Trip</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="testimonial">
+    <div class="wrap test-row">
+      <div class="test-left">
+        <h3>What people say <span class="accent">about us.</span></h3>
+      </div>
+      <div class="test-right">
+        <div class="testimonial-card">
+          <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Image (10).png" alt="person">
+          <blockquote>
+            “On the Windows talking painted picture yet its express parties use. Sure last upon be some us known time. Of delivered or diverted no.”
+          </blockquote>
+          <div class="test-author">
+            <strong>Mike Taylor</strong>
+            <small>Customer</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section class="blog">
+    <div class="wrap section-head">
+      <h2>Get update with <span class="accent">latest blog</span></h2>
+    </div>
+
+    <div class="wrap cards-row">
+      <div class="card blog-card">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Image (11).png" alt="">
+        <h4>The Amazing Difference in Year of Travelling</h4>
+        <small>July 27, 2021</small>
+      </div>
+      <div class="card blog-card">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Image (12).png" alt="">
+        <h4>Travel for enough, you meet yourself</h4>
+        <small>July 27, 2021</small>
+      </div>
+      <div class="card blog-card">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Image (13).png" alt="">
+        <h4>How to Save Money While Visiting Africa</h4>
+        <small>July 27, 2021</small>
+      </div>
+      <div class="card blog-card">
+        <img src="C:\Users\lathi\OneDrive\Desktop\guvi.html\Image (14).png" alt="">
+        <h4>Reflections on 5 Months of Travel</h4>
+        <small>July 27, 2021</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBSCRIBE -->
+  <section class="subscribe">
+    <div class="wrap sub-row">
+      <div class="sub-left">
+        <h3>Subscribe and get exclusive deals & offer</h3>
+      </div>
+      <div class="sub-right">
+        <input type="email" id="sub-email" placeholder="Enter your mail">
+        <button id="sub-btn">Subscribe</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div class="footer-col">
+        <div class="logo"><img src="images/logo-icon.png" alt="" class="logo-icon"><span class="logo-text">Trabook</span></div>
+        <p class="muted">Book your trip in minute, get full control for much longer.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Privacy</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <a href="#">Help/FAQ</a>
+        <a href="#">Press</a>
+      </div>
+      <div class="footer-col">
+        <h5>More</h5>
+        <a href="#">Our Blog</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+    </div>
+    <div class="wrap copyright">© Trabook 2025. All rights reserved.</div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
